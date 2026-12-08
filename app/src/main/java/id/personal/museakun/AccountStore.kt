@@ -1,1 +1,382 @@
-cGFja2FnZSBpZC5wZXJzb25hbC5tdXNlYWt1bgoKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkRhdGFJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5EYXRhT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzCmltcG9ydCBqYXZhLm5pby5maWxlLkF0b21pY01vdmVOb3RTdXBwb3J0ZWRFeGNlcHRpb24KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXMKaW1wb3J0IGphdmEubmlvLmZpbGUuU3RhbmRhcmRDb3B5T3B0aW9uCmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbnMKaW1wb3J0IGphdmEudXRpbC5MaW5rZWRIYXNoU2V0CmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKLyoqCiAqIFBlcnNpc3RzIHRoZSBhY2NvdW50IGxpc3QgaW4gYSBzbWFsbCBiaW5hcnkgZmlsZSAoYGFjY291bnRzLmRhdGApIHdpdGggYW4KICogYGFjY291bnRzLmJha2AgYmFja3VwIHRoYXQgaXMgcmVzdG9yZWQgd2hlbiB0aGUgbWFpbiBmaWxlIGlzIHVucmVhZGFibGUuCiAqCiAqIFRoZSBvbi1kaXNrIGZvcm1hdCBpcyBrZXB0IGlkZW50aWNhbCB0byBlYXJsaWVyIHZlcnNpb25zIG9mIHRoZSBhcHAgc28KICogZXhpc3RpbmcgYWNjb3VudCBkYXRhIHN0YXlzIHJlYWRhYmxlIGFmdGVyIGFuIHVwZ3JhZGUuCiAqLwpjbGFzcyBBY2NvdW50U3RvcmUoZGlyOiBGaWxlKSB7CgogICAgY2xhc3MgQWNjb3VudCh2YWwgaWQ6IFN0cmluZywgdmFsIG5hbWU6IFN0cmluZywgdmFsIHVybDogU3RyaW5nKSB7CiAgICAgICAgZnVuIHByb2ZpbGVOYW1lKCk6IFN0cmluZyA9ICJtdXNlXyIgKyBpZAogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgU3RhdGUgewogICAgICAgIHZhciBuZXh0TnVtYmVyOiBMb25nID0gMUwKICAgICAgICB2YXIgYWN0aXZlSWQ6IFN0cmluZyA9ICIiCiAgICAgICAgdmFsIGFjY291bnRzOiBNdXRhYmxlTGlzdDxBY2NvdW50PiA9IEFycmF5TGlzdCgpCiAgICAgICAgdmFsIHBlbmRpbmdEZWxldGVzOiBNdXRhYmxlU2V0PFN0cmluZz4gPSBMaW5rZWRIYXNoU2V0KCkKCiAgICAgICAgZnVuIGNvcHkoKTogU3RhdGUgewogICAgICAgICAgICB2YWwgc3RhdGUgPSBTdGF0ZSgpCiAgICAgICAgICAgIHN0YXRlLm5leHROdW1iZXIgPSBuZXh0TnVtYmVyCiAgICAgICAgICAgIHN0YXRlLmFjdGl2ZUlkID0gYWN0aXZlSWQKICAgICAgICAgICAgc3RhdGUuYWNjb3VudHMuYWRkQWxsKGFjY291bnRzKQogICAgICAgICAgICBzdGF0ZS5wZW5kaW5nRGVsZXRlcy5hZGRBbGwocGVuZGluZ0RlbGV0ZXMpCiAgICAgICAgICAgIHJldHVybiBzdGF0ZQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCBmaWxlOiBGaWxlCiAgICBwcml2YXRlIHZhbCBiYWNrdXA6IEZpbGUKICAgIHByaXZhdGUgdmFyIHN0YXRlOiBTdGF0ZSA9IFN0YXRlKCkKICAgIHByaXZhdGUgdmFyIHJlY292ZXJlZEJhY2t1cEZsYWc6IEJvb2xlYW4gPSBmYWxzZQoKICAgIGluaXQgewogICAgICAgIGlmICghZGlyLmlzRGlyZWN0b3J5ICYmICFkaXIubWtkaXJzKCkpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkZvbGRlciBkYXRhIHRpZGFrIGJpc2EgZGlidWF0LiIpCiAgICAgICAgfQogICAgICAgIGZpbGUgPSBGaWxlKGRpciwgImFjY291bnRzLmRhdCIpCiAgICAgICAgYmFja3VwID0gRmlsZShkaXIsICJhY2NvdW50cy5iYWsiKQogICAgICAgIGlmIChmaWxlLmV4aXN0cygpIHx8IGJhY2t1cC5leGlzdHMoKSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgc3RhdGUgPSBkZWNvZGUoRmlsZXMucmVhZEFsbEJ5dGVzKGZpbGUudG9QYXRoKCkpKQogICAgICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9IGRlY29kZShGaWxlcy5yZWFkQWxsQnl0ZXMoYmFja3VwLnRvUGF0aCgpKSkKICAgICAgICAgICAgICAgICAgICByZWNvdmVyZWRCYWNrdXBGbGFnID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIEZpbGVzLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgIGJhY2t1cC50b1BhdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZS50b1BhdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgU3RhbmRhcmRDb3B5T3B0aW9uLlJFUExBQ0VfRVhJU1RJTkcKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9IGNhdGNoICh1bnVzZWQ6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkRhdGEgYWt1biBnYWdhbCBkaWJhY2EuIERhdGEgYXNsaSB0ZXRhcCBkaXNpbXBhbi4iLCBlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbW1pdChuZXdTdGF0ZTogU3RhdGUpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBlbmNvZGUobmV3U3RhdGUpCiAgICAgICAgdmFsIHRtcCA9IEZpbGUoZmlsZS5wYXJlbnRGaWxlLCAiYWNjb3VudHMudG1wIikKICAgICAgICB0cnkgewogICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKHRtcCkudXNlIHsgb3V0IC0+CiAgICAgICAgICAgICAgICBvdXQud3JpdGUoYnl0ZXMpCiAgICAgICAgICAgICAgICBvdXQuZmQuc3luYygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGZpbGUuaXNGaWxlKSB7CiAgICAgICAgICAgICAgICBGaWxlcy5jb3B5KGZpbGUudG9QYXRoKCksIGJhY2t1cC50b1BhdGgoKSwgU3RhbmRhcmRDb3B5T3B0aW9uLlJFUExBQ0VfRVhJU1RJTkcpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIEZpbGVzLm1vdmUoCiAgICAgICAgICAgICAgICAgICAgdG1wLnRvUGF0aCgpLAogICAgICAgICAgICAgICAgICAgIGZpbGUudG9QYXRoKCksCiAgICAgICAgICAgICAgICAgICAgU3RhbmRhcmRDb3B5T3B0aW9uLlJFUExBQ0VfRVhJU1RJTkcsCiAgICAgICAgICAgICAgICAgICAgU3RhbmRhcmRDb3B5T3B0aW9uLkFUT01JQ19NT1ZFCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gY2F0Y2ggKHVudXNlZDogQXRvbWljTW92ZU5vdFN1cHBvcnRlZEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgRmlsZXMubW92ZSh0bXAudG9QYXRoKCksIGZpbGUudG9QYXRoKCksIFN0YW5kYXJkQ29weU9wdGlvbi5SRVBMQUNFX0VYSVNUSU5HKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0YXRlID0gbmV3U3RhdGUKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyh0bXAudG9QYXRoKCkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluZGV4T2YoaWQ6IFN0cmluZyk6IEludCB7CiAgICAgICAgZm9yIChpIGluIHN0YXRlLmFjY291bnRzLmluZGljZXMpIHsKICAgICAgICAgICAgaWYgKHN0YXRlLmFjY291bnRzW2ldLmlkID09IGlkKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gaQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiAtMQogICAgfQoKICAgIGZ1biBhY2NvdW50cygpOiBMaXN0PEFjY291bnQ+ID0gQ29sbGVjdGlvbnMudW5tb2RpZmlhYmxlTGlzdChzdGF0ZS5hY2NvdW50cykKCiAgICBmdW4gYWN0aXZhdGUoaWQ6IFN0cmluZykgewogICAgICAgIGlmIChmaW5kKGlkKSA9PSBudWxsIHx8IHN0YXRlLmFjdGl2ZUlkID09IGlkKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgY29weSA9IHN0YXRlLmNvcHkoKQogICAgICAgIGNvcHkuYWN0aXZlSWQgPSBpZAogICAgICAgIGNvbW1pdChjb3B5KQogICAgfQoKICAgIGZ1biBhY3RpdmUoKTogQWNjb3VudD8gPSBmaW5kKHN0YXRlLmFjdGl2ZUlkKQoKICAgIGZ1biBhZGQobmFtZTogU3RyaW5nKTogQWNjb3VudCB7CiAgICAgICAgdmFsIGNvcHkgPSBzdGF0ZS5jb3B5KCkKICAgICAgICB2YWwgYWNjb3VudCA9IEFjY291bnQoVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwgdmFsaWROYW1lKG5hbWUpLCBIT01FKQogICAgICAgIGNvcHkuYWNjb3VudHMuYWRkKGFjY291bnQpCiAgICAgICAgY29weS5uZXh0TnVtYmVyKysKICAgICAgICBjb3B5LmFjdGl2ZUlkID0gYWNjb3VudC5pZAogICAgICAgIGNvbW1pdChjb3B5KQogICAgICAgIHJldHVybiBhY2NvdW50CiAgICB9CgogICAgZnVuIGRlbGV0aW9uQ29tcGxldGUocHJvZmlsZU5hbWU6IFN0cmluZykgewogICAgICAgIGlmIChzdGF0ZS5wZW5kaW5nRGVsZXRlcy5jb250YWlucyhwcm9maWxlTmFtZSkpIHsKICAgICAgICAgICAgdmFsIGNvcHkgPSBzdGF0ZS5jb3B5KCkKICAgICAgICAgICAgY29weS5wZW5kaW5nRGVsZXRlcy5yZW1vdmUocHJvZmlsZU5hbWUpCiAgICAgICAgICAgIGNvbW1pdChjb3B5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZmluZChpZDogU3RyaW5nPyk6IEFjY291bnQ/IHsKICAgICAgICBmb3IgKGFjY291bnQgaW4gc3RhdGUuYWNjb3VudHMpIHsKICAgICAgICAgICAgaWYgKGFjY291bnQuaWQgPT0gaWQpIHsKICAgICAgICAgICAgICAgIHJldHVybiBhY2NvdW50CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gbmV4dE5hbWUoKTogU3RyaW5nIHsKICAgICAgICB2YWwgdXNlZCA9IEhhc2hTZXQ8U3RyaW5nPigpCiAgICAgICAgZm9yIChhY2NvdW50IGluIHN0YXRlLmFjY291bnRzKSB7CiAgICAgICAgICAgIHVzZWQuYWRkKGFjY291bnQubmFtZSkKICAgICAgICB9CiAgICAgICAgdmFyIG51bWJlciA9IDFMCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdmFsIGNhbmRpZGF0ZSA9ICJBa3VuICIgKyBudW1iZXIKICAgICAgICAgICAgaWYgKCF1c2VkLmNvbnRhaW5zKGNhbmRpZGF0ZSkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBjYW5kaWRhdGUKICAgICAgICAgICAgfQogICAgICAgICAgICBudW1iZXIrKwogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcGVuZGluZ0RlbGV0ZXMoKTogU2V0PFN0cmluZz4gPSBDb2xsZWN0aW9ucy51bm1vZGlmaWFibGVTZXQoc3RhdGUucGVuZGluZ0RlbGV0ZXMpCgogICAgZnVuIHJlY292ZXJlZEJhY2t1cCgpOiBCb29sZWFuID0gcmVjb3ZlcmVkQmFja3VwRmxhZwoKICAgIGZ1biByZW1lbWJlclVybChpZDogU3RyaW5nLCB1cmw6IFN0cmluZz8pIHsKICAgICAgICB2YWwgYWNjb3VudCA9IGZpbmQoaWQpID86IHJldHVybgogICAgICAgIGlmICh1cmwgPT0gbnVsbCB8fCB1cmwgPT0gYWNjb3VudC51cmwgfHwgdXJsLmxlbmd0aCA+IE1BWF9VUkxfTEVOR1RIIHx8CiAgICAgICAgICAgICF1cmwuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iKQogICAgICAgICkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGNvcHkgPSBzdGF0ZS5jb3B5KCkKICAgICAgICBjb3B5LmFjY291bnRzW2luZGV4T2YoaWQpXSA9IEFjY291bnQoaWQsIGFjY291bnQubmFtZSwgdXJsKQogICAgICAgIGNvbW1pdChjb3B5KQogICAgfQoKICAgIGZ1biByZW1vdmUoaWQ6IFN0cmluZykgewogICAgICAgIHZhbCBhY2NvdW50ID0gZmluZChpZCkgPzogcmV0dXJuCiAgICAgICAgdmFsIGNvcHkgPSBzdGF0ZS5jb3B5KCkKICAgICAgICB2YWwgaW5kZXggPSBpbmRleE9mKGlkKQogICAgICAgIGNvcHkuYWNjb3VudHMucmVtb3ZlQXQoaW5kZXgpCiAgICAgICAgY29weS5wZW5kaW5nRGVsZXRlcy5hZGQoYWNjb3VudC5wcm9maWxlTmFtZSgpKQogICAgICAgIGlmIChpZCA9PSBjb3B5LmFjdGl2ZUlkKSB7CiAgICAgICAgICAgIGNvcHkuYWN0aXZlSWQgPSBpZiAoY29weS5hY2NvdW50cy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgICIiCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjb3B5LmFjY291bnRzW01hdGgubWluKGluZGV4LCBjb3B5LmFjY291bnRzLnNpemUgLSAxKV0uaWQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjb21taXQoY29weSkKICAgIH0KCiAgICBmdW4gcmVuYW1lKGlkOiBTdHJpbmcsIG5hbWU6IFN0cmluZykgewogICAgICAgIHZhbCBhY2NvdW50ID0gZmluZChpZCkgPzogcmV0dXJuCiAgICAgICAgdmFsIGNvcHkgPSBzdGF0ZS5jb3B5KCkKICAgICAgICBjb3B5LmFjY291bnRzW2luZGV4T2YoaWQpXSA9IEFjY291bnQoaWQsIHZhbGlkTmFtZShuYW1lKSwgYWNjb3VudC51cmwpCiAgICAgICAgY29tbWl0KGNvcHkpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEhPTUUgPSAiaHR0cHM6Ly9tdXNlLmFpIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BR0lDID0gMTI5NjExNzgwOQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9VUkxfTEVOR1RIID0gMTYzODQKCiAgICAgICAgcHJpdmF0ZSBmdW4gZGVjb2RlKGJ5dGVzOiBCeXRlQXJyYXkpOiBTdGF0ZSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBEYXRhSW5wdXRTdHJlYW0oQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMpKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgICAgIGlmIChpbnB1dC5yZWFkSW50KCkgIT0gTUFHSUMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkZvcm1hdCBkYXRhIHNhbGFoLiIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCBzdGF0ZSA9IFN0YXRlKCkKICAgICAgICAgICAgICAgICAgICBzdGF0ZS5uZXh0TnVtYmVyID0gaW5wdXQucmVhZExvbmcoKQogICAgICAgICAgICAgICAgICAgIHN0YXRlLmFjdGl2ZUlkID0gcmVhZFN0cmluZyhpbnB1dCkKICAgICAgICAgICAgICAgICAgICBpZiAoc3RhdGUubmV4dE51bWJlciA8IDEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIk5vbW9yIGFrdW4gcnVzYWsuIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gcmVhZENvdW50KGlucHV0LCAxMikKICAgICAgICAgICAgICAgICAgICB2YWwgaWRzID0gTGlua2VkSGFzaFNldDxTdHJpbmc+KCkKICAgICAgICAgICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBjb3VudCkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaWQgPSByZWFkU3RyaW5nKGlucHV0KQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IHJlYWRTdHJpbmcoaW5wdXQpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB1cmwgPSByZWFkU3RyaW5nKGlucHV0KQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoVVVJRC5mcm9tU3RyaW5nKGlkKS50b1N0cmluZygpICE9IGlkIHx8ICFpZHMuYWRkKGlkKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIklEIGFrdW4gcnVzYWsuIikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB2YWxpZE5hbWUobmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCF1cmwuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iKSB8fCB1cmwubGVuZ3RoID4gTUFYX1VSTF9MRU5HVEgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJBbGFtYXQgYWt1biBydXNhay4iKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXRlLmFjY291bnRzLmFkZChBY2NvdW50KGlkLCBuYW1lLCB1cmwpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgZGVsZXRlQ291bnQgPSByZWFkQ291bnQoaW5wdXQsIDQpCiAgICAgICAgICAgICAgICAgICAgZm9yIChpIGluIDAgdW50aWwgZGVsZXRlQ291bnQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHByb2ZpbGUgPSByZWFkU3RyaW5nKGlucHV0KQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIXByb2ZpbGUuc3RhcnRzV2l0aCgibXVzZV8iKSB8fCBpZHMuY29udGFpbnMocHJvZmlsZS5zdWJzdHJpbmcoNSkpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiQW50cmVhbiBoYXB1cyBydXNhay4iKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIFVVSUQuZnJvbVN0cmluZyhwcm9maWxlLnN1YnN0cmluZyg1KSkKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGUucGVuZGluZ0RlbGV0ZXMuYWRkKHByb2ZpbGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChpbnB1dC5hdmFpbGFibGUoKSAhPSAwIHx8CiAgICAgICAgICAgICAgICAgICAgICAgIChzdGF0ZS5hY3RpdmVJZC5pc05vdEVtcHR5KCkgJiYgIWlkcy5jb250YWlucyhzdGF0ZS5hY3RpdmVJZCkpCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJEYXRhIGFrdW4gdGlkYWsga29uc2lzdGVuLiIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHJldHVybiBzdGF0ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGNhdGNoIChlOiBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJEYXRhIGFrdW4gcnVzYWsuIiwgZSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZW5jb2RlKHN0YXRlOiBTdGF0ZSk6IEJ5dGVBcnJheSB7CiAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgICAgICBEYXRhT3V0cHV0U3RyZWFtKGJ1ZmZlcikudXNlIHsgb3V0IC0+CiAgICAgICAgICAgICAgICBvdXQud3JpdGVJbnQoTUFHSUMpCiAgICAgICAgICAgICAgICBvdXQud3JpdGVMb25nKHN0YXRlLm5leHROdW1iZXIpCiAgICAgICAgICAgICAgICB3cml0ZVN0cmluZyhvdXQsIHN0YXRlLmFjdGl2ZUlkKQogICAgICAgICAgICAgICAgb3V0LndyaXRlSW50KHN0YXRlLmFjY291bnRzLnNpemUpCiAgICAgICAgICAgICAgICBmb3IgKGFjY291bnQgaW4gc3RhdGUuYWNjb3VudHMpIHsKICAgICAgICAgICAgICAgICAgICB3cml0ZVN0cmluZyhvdXQsIGFjY291bnQuaWQpCiAgICAgICAgICAgICAgICAgICAgd3JpdGVTdHJpbmcob3V0LCBhY2NvdW50Lm5hbWUpCiAgICAgICAgICAgICAgICAgICAgd3JpdGVTdHJpbmcob3V0LCBhY2NvdW50LnVybCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG91dC53cml0ZUludChzdGF0ZS5wZW5kaW5nRGVsZXRlcy5zaXplKQogICAgICAgICAgICAgICAgZm9yIChwcm9maWxlIGluIHN0YXRlLnBlbmRpbmdEZWxldGVzKSB7CiAgICAgICAgICAgICAgICAgICAgd3JpdGVTdHJpbmcob3V0LCBwcm9maWxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBidWZmZXIudG9CeXRlQXJyYXkoKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gcmVhZENvdW50KGlucHV0OiBEYXRhSW5wdXRTdHJlYW0sIG1pbkVudHJ5Qnl0ZXM6IEludCk6IEludCB7CiAgICAgICAgICAgIHZhbCBjb3VudCA9IGlucHV0LnJlYWRJbnQoKQogICAgICAgICAgICBpZiAoY291bnQgPCAwIHx8IGNvdW50ID4gaW5wdXQuYXZhaWxhYmxlKCkgLyBtaW5FbnRyeUJ5dGVzKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiSnVtbGFoIGVudHJpIHJ1c2FrLiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGNvdW50CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biByZWFkU3RyaW5nKGlucHV0OiBEYXRhSW5wdXRTdHJlYW0pOiBTdHJpbmcgewogICAgICAgICAgICB2YWwgbGVuZ3RoID0gaW5wdXQucmVhZEludCgpCiAgICAgICAgICAgIGlmIChsZW5ndGggPCAwIHx8IGxlbmd0aCA+IGlucHV0LmF2YWlsYWJsZSgpKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiVGVrcyBkYXRhIHJ1c2FrLiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGJ5dGVzID0gQnl0ZUFycmF5KGxlbmd0aCkKICAgICAgICAgICAgaW5wdXQucmVhZEZ1bGx5KGJ5dGVzKQogICAgICAgICAgICByZXR1cm4gU3RyaW5nKGJ5dGVzLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gdmFsaWROYW1lKG5hbWU6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgICAgICB2YWwgdHJpbW1lZCA9IG5hbWU/LnRyaW0oKSA/OiAiIgogICAgICAgICAgICBpZiAodHJpbW1lZC5pc0VtcHR5KCkgfHwgdHJpbW1lZC5sZW5ndGggPiA4MCkgewogICAgICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJOYW1hIGFrdW4gaGFydXMgYmVyaXNpIDHigJM4MCBrYXJha3Rlci4iKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cmltbWVkCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB3cml0ZVN0cmluZyhvdXQ6IERhdGFPdXRwdXRTdHJlYW0sIHZhbHVlOiBTdHJpbmcpIHsKICAgICAgICAgICAgdmFsIGJ5dGVzID0gdmFsdWUudG9CeXRlQXJyYXkoU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgb3V0LndyaXRlSW50KGJ5dGVzLnNpemUpCiAgICAgICAgICAgIG91dC53cml0ZShieXRlcykKICAgICAgICB9CiAgICB9Cn0K
+package id.personal.museakun
+
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.io.DataInputStream
+import java.io.DataOutputStream
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.nio.charset.StandardCharsets
+import java.nio.file.AtomicMoveNotSupportedException
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.util.Collections
+import java.util.LinkedHashSet
+import java.util.UUID
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicReference
+
+/**
+ * Persists the account list in a small binary file (`accounts.dat`) with an
+ * `accounts.bak` backup that is restored when the main file is unreadable.
+ *
+ * The on-disk format is kept identical to earlier versions of the app so
+ * existing account data stays readable after an upgrade.
+ */
+class AccountStore(dir: File) {
+
+    class Account(val id: String, val name: String, val url: String) {
+        fun profileName(): String = "muse_" + id
+    }
+
+    private class State {
+        var nextNumber: Long = 1L
+        var activeId: String = ""
+        val accounts: MutableList<Account> = ArrayList()
+        val pendingDeletes: MutableSet<String> = LinkedHashSet()
+
+        fun copy(): State {
+            val state = State()
+            state.nextNumber = nextNumber
+            state.activeId = activeId
+            state.accounts.addAll(accounts)
+            state.pendingDeletes.addAll(pendingDeletes)
+            return state
+        }
+    }
+
+    private val file: File
+    private val backup: File
+    private var state: State = State()
+    private var recoveredBackupFlag: Boolean = false
+
+    /**
+     * Called on the writer thread when a background save fails. The UI layer
+     * sets this to surface a storage error; the in-memory state stays valid
+     * and the next successful save rewrites the whole file.
+     */
+    var onWriteError: (() -> Unit)? = null
+
+    // Saves run on a single background thread so fsync never blocks the UI.
+    // Bursts (for example rememberUrl during SPA navigation) coalesce: only
+    // the newest snapshot is written, always as one complete atomic file.
+    private val writer = Executors.newSingleThreadExecutor { runnable ->
+        Thread(runnable, "museakun-store-writer").apply { isDaemon = true }
+    }
+    private val pendingBytes = AtomicReference<ByteArray?>(null)
+    private val writerScheduled = AtomicReference(false)
+
+    init {
+        if (!dir.isDirectory && !dir.mkdirs()) {
+            throw IOException("Folder data tidak bisa dibuat.")
+        }
+        file = File(dir, "accounts.dat")
+        backup = File(dir, "accounts.bak")
+        if (file.exists() || backup.exists()) {
+            try {
+                state = decode(Files.readAllBytes(file.toPath()))
+            } catch (e: IOException) {
+                try {
+                    state = decode(Files.readAllBytes(backup.toPath()))
+                    recoveredBackupFlag = true
+                    Files.copy(
+                        backup.toPath(),
+                        file.toPath(),
+                        StandardCopyOption.REPLACE_EXISTING
+                    )
+                } catch (unused: IOException) {
+                    throw IOException("Data akun gagal dibaca. Data asli tetap disimpan.", e)
+                }
+            }
+        }
+    }
+
+    private fun commit(newState: State) {
+        state = newState
+        pendingBytes.set(encode(newState))
+        if (writerScheduled.compareAndSet(false, true)) {
+            writer.execute { drainWrites() }
+        }
+    }
+
+    private fun drainWrites() {
+        while (true) {
+            val bytes = pendingBytes.getAndSet(null)
+            if (bytes == null) {
+                writerScheduled.set(false)
+                // A commit may have raced in between; re-check before idling.
+                if (pendingBytes.get() == null) {
+                    return
+                }
+                if (!writerScheduled.compareAndSet(false, true)) {
+                    return
+                }
+                continue
+            }
+            try {
+                writeAtomically(bytes)
+            } catch (unused: IOException) {
+                onWriteError?.invoke()
+            }
+        }
+    }
+
+    private fun writeAtomically(bytes: ByteArray) {
+        val tmp = File(file.parentFile, "accounts.tmp")
+        try {
+            FileOutputStream(tmp).use { out ->
+                out.write(bytes)
+                out.fd.sync()
+            }
+            if (file.isFile) {
+                Files.copy(file.toPath(), backup.toPath(), StandardCopyOption.REPLACE_EXISTING)
+            }
+            try {
+                Files.move(
+                    tmp.toPath(),
+                    file.toPath(),
+                    StandardCopyOption.REPLACE_EXISTING,
+                    StandardCopyOption.ATOMIC_MOVE
+                )
+            } catch (unused: AtomicMoveNotSupportedException) {
+                Files.move(tmp.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING)
+            }
+        } finally {
+            Files.deleteIfExists(tmp.toPath())
+        }
+    }
+
+    /** Waits until queued saves have reached disk (used before exiting). */
+    fun awaitWrites(timeoutMs: Long = 3000) {
+        val latch = CountDownLatch(1)
+        writer.execute { latch.countDown() }
+        try {
+            latch.await(timeoutMs, TimeUnit.MILLISECONDS)
+        } catch (unused: InterruptedException) {
+            Thread.currentThread().interrupt()
+        }
+    }
+
+    private fun indexOf(id: String): Int {
+        for (i in state.accounts.indices) {
+            if (state.accounts[i].id == id) {
+                return i
+            }
+        }
+        return -1
+    }
+
+    @Synchronized
+    fun accounts(): List<Account> = Collections.unmodifiableList(state.accounts)
+
+    @Synchronized
+    fun activate(id: String) {
+        if (find(id) == null || state.activeId == id) {
+            return
+        }
+        val copy = state.copy()
+        copy.activeId = id
+        commit(copy)
+    }
+
+    @Synchronized
+    fun active(): Account? = find(state.activeId)
+
+    @Synchronized
+    fun add(name: String): Account {
+        val copy = state.copy()
+        val account = Account(UUID.randomUUID().toString(), validName(name), HOME)
+        copy.accounts.add(account)
+        copy.nextNumber++
+        copy.activeId = account.id
+        commit(copy)
+        return account
+    }
+
+    @Synchronized
+    fun deletionComplete(profileName: String) {
+        if (state.pendingDeletes.contains(profileName)) {
+            val copy = state.copy()
+            copy.pendingDeletes.remove(profileName)
+            commit(copy)
+        }
+    }
+
+    @Synchronized
+    fun find(id: String?): Account? {
+        for (account in state.accounts) {
+            if (account.id == id) {
+                return account
+            }
+        }
+        return null
+    }
+
+    @Synchronized
+    fun nextName(): String {
+        val used = HashSet<String>()
+        for (account in state.accounts) {
+            used.add(account.name)
+        }
+        var number = 1L
+        while (true) {
+            val candidate = "Akun " + number
+            if (!used.contains(candidate)) {
+                return candidate
+            }
+            number++
+        }
+    }
+
+    @Synchronized
+    fun pendingDeletes(): Set<String> = Collections.unmodifiableSet(state.pendingDeletes)
+
+    fun recoveredBackup(): Boolean = recoveredBackupFlag
+
+    @Synchronized
+    fun rememberUrl(id: String, url: String?) {
+        val account = find(id) ?: return
+        if (url == null || url == account.url || url.length > MAX_URL_LENGTH ||
+            !url.startsWith("https://")
+        ) {
+            return
+        }
+        val copy = state.copy()
+        copy.accounts[indexOf(id)] = Account(id, account.name, url)
+        commit(copy)
+    }
+
+    @Synchronized
+    fun remove(id: String) {
+        val account = find(id) ?: return
+        val copy = state.copy()
+        val index = indexOf(id)
+        copy.accounts.removeAt(index)
+        copy.pendingDeletes.add(account.profileName())
+        if (id == copy.activeId) {
+            copy.activeId = if (copy.accounts.isEmpty()) {
+                ""
+            } else {
+                copy.accounts[Math.min(index, copy.accounts.size - 1)].id
+            }
+        }
+        commit(copy)
+    }
+
+    @Synchronized
+    fun rename(id: String, name: String) {
+        val account = find(id) ?: return
+        val copy = state.copy()
+        copy.accounts[indexOf(id)] = Account(id, validName(name), account.url)
+        commit(copy)
+    }
+
+    companion object {
+        const val HOME = "https://muse.ai"
+        private const val MAGIC = 1296117809
+        private const val MAX_URL_LENGTH = 16384
+
+        private fun decode(bytes: ByteArray): State {
+            try {
+                DataInputStream(ByteArrayInputStream(bytes)).use { input ->
+                    if (input.readInt() != MAGIC) {
+                        throw IOException("Format data salah.")
+                    }
+                    val state = State()
+                    state.nextNumber = input.readLong()
+                    state.activeId = readString(input)
+                    if (state.nextNumber < 1) {
+                        throw IOException("Nomor akun rusak.")
+                    }
+                    val count = readCount(input, 12)
+                    val ids = LinkedHashSet<String>()
+                    for (i in 0 until count) {
+                        val id = readString(input)
+                        val name = readString(input)
+                        val url = readString(input)
+                        if (UUID.fromString(id).toString() != id || !ids.add(id)) {
+                            throw IOException("ID akun rusak.")
+                        }
+                        validName(name)
+                        if (!url.startsWith("https://") || url.length > MAX_URL_LENGTH) {
+                            throw IOException("Alamat akun rusak.")
+                        }
+                        state.accounts.add(Account(id, name, url))
+                    }
+                    val deleteCount = readCount(input, 4)
+                    for (i in 0 until deleteCount) {
+                        val profile = readString(input)
+                        if (!profile.startsWith("muse_") || ids.contains(profile.substring(5))) {
+                            throw IOException("Antrean hapus rusak.")
+                        }
+                        UUID.fromString(profile.substring(5))
+                        state.pendingDeletes.add(profile)
+                    }
+                    if (input.available() != 0 ||
+                        (state.activeId.isNotEmpty() && !ids.contains(state.activeId))
+                    ) {
+                        throw IOException("Data akun tidak konsisten.")
+                    }
+                    return state
+                }
+            } catch (e: IllegalArgumentException) {
+                throw IOException("Data akun rusak.", e)
+            }
+        }
+
+        private fun encode(state: State): ByteArray {
+            val buffer = ByteArrayOutputStream()
+            DataOutputStream(buffer).use { out ->
+                out.writeInt(MAGIC)
+                out.writeLong(state.nextNumber)
+                writeString(out, state.activeId)
+                out.writeInt(state.accounts.size)
+                for (account in state.accounts) {
+                    writeString(out, account.id)
+                    writeString(out, account.name)
+                    writeString(out, account.url)
+                }
+                out.writeInt(state.pendingDeletes.size)
+                for (profile in state.pendingDeletes) {
+                    writeString(out, profile)
+                }
+            }
+            return buffer.toByteArray()
+        }
+
+        private fun readCount(input: DataInputStream, minEntryBytes: Int): Int {
+            val count = input.readInt()
+            if (count < 0 || count > input.available() / minEntryBytes) {
+                throw IOException("Jumlah entri rusak.")
+            }
+            return count
+        }
+
+        private fun readString(input: DataInputStream): String {
+            val length = input.readInt()
+            if (length < 0 || length > input.available()) {
+                throw IOException("Teks data rusak.")
+            }
+            val bytes = ByteArray(length)
+            input.readFully(bytes)
+            return String(bytes, StandardCharsets.UTF_8)
+        }
+
+        private fun validName(name: String?): String {
+            val trimmed = name?.trim() ?: ""
+            if (trimmed.isEmpty() || trimmed.length > 80) {
+                throw IllegalArgumentException("Nama akun harus berisi 1–80 karakter.")
+            }
+            return trimmed
+        }
+
+        private fun writeString(out: DataOutputStream, value: String) {
+            val bytes = value.toByteArray(StandardCharsets.UTF_8)
+            out.writeInt(bytes.size)
+            out.write(bytes)
+        }
+    }
+}

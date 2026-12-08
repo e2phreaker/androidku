@@ -1,1 +1,81 @@
-IyBNdXNlIEFrdW4KCkFwbGlrYXNpIEFuZHJvaWQgdW50dWsgbWVuZ2Vsb2xhIGJlYmVyYXBhIGFrdW4gTXVzZSAobXVzZS5haSkgZGFsYW0gc2F0dQphcGxpa2FzaS4gU2V0aWFwIGFrdW4gcHVueWEgc2VzaSBsb2dpbiB0ZXJwaXNhaCAocHJvZmlsIFdlYlZpZXcgc2VuZGlyaSksCmphZGkgYmVycGluZGFoIGFrdW4gdGlkYWsgcGVybHUgbG9nb3V0LWxvZ2luIHVsYW5nLgoKLSBQYWNrYWdlOiBgaWQucGVyc29uYWwubXVzZWFrdW5gCi0gVmVyc2k6ICoqMS4wLjAqKiAodmVyc2lvbkNvZGUgMTIpCi0gTWluIFNESyAyNiwgdGFyZ2V0IFNESyAzNQotIEtvdGxpbiArIEFuZHJvaWRYIFdlYktpdCAobXVsdGktcHJvZmlsZSBXZWJWaWV3KQoKQXBsaWthc2kgaW5kZXBlbmRlbi4gVGlkYWsgYmVyYWZpbGlhc2kgZGVuZ2FuIE11c2UgYXRhdSBNZXRhLgpEZXZlbG9wZXI6IEFzZXAgUmlhbnRvIChAYXNlcDI4MykKCiMjIEZpdHVyCgotIFRhYiBha3VuIGRpIGJhZ2lhbiBhdGFzOyBrZXR1ayB1bnR1ayBwaW5kYWgsIHRhaGFuIHVudHVrIG9wc2kKICAoZ2FudGkgbmFtYSwgaGFwdXMsIGNhcmkgYWt1biwgdGVudGFuZywga2VsdWFyKS4KLSBUYW1iYWggYWt1biB0YW5wYSBiYXRhcyBwcmFrdGlzOyBuYW1hIDHigJM4MCBrYXJha3Rlci4KLSBQZW5jYXJpYW4gYWt1biwgdGVtYSB0ZXJhbmcvZ2VsYXAvaWt1dGkgc2lzdGVtLCBpa29uIGxhdW5jaGVyIG1lbmdpa3V0aSB0ZW1hLgotIFNldGlhcCBha3VuIG1lbmdpbmdhdCBoYWxhbWFuIHRlcmFraGlybnlhIGRhbiBkaWJ1a2Ega2VtYmFsaSBkaSBzYW5hLgotIFVuZHVoYW4gZGFyaSBoYWxhbWFuIHdlYiB0ZXJzaW1wYW4ga2UgZm9sZGVyIERvd25sb2Fkcy4KLSBUYXV0YW4gZWtzdGVybmFsIGRhbiB0YXV0YW4gYGludGVudDovL2AgZGlidWthIGRpIGFwbGlrYXNpIHR1anVhbjsKICB0YXV0YW4gYGh0dHA6Ly9gIGRpYmxva2lyLCBkYW4ga2VzYWxhaGFuIHNlcnRpZmlrYXQgU1NMIHRpZGFrIHBlcm5haAogIGRpdGVydXNrYW4uCi0gRGF0YSBha3VuIHRlcnNpbXBhbiBsb2thbCAoYGFjY291bnRzLmRhdGAgKyBjYWRhbmdhbiBgYWNjb3VudHMuYmFrYCkKICBkYW4gcHVsaWggb3RvbWF0aXMgZGFyaSBjYWRhbmdhbiBiaWxhIGZpbGUgdXRhbWEgcnVzYWsuCgojIyBQZXJiYWlrYW4gZGkgdjEuMC4wCgotIFVuZHVoYW4gc2VrYXJhbmcgYmVyZnVuZ3NpIChzZWJlbHVtbnlhIHRpZGFrIGFkYSBkb3dubG9hZCBsaXN0ZW5lcikuCi0gVGF1dGFuIGBpbnRlbnQ6Ly9gIGtpbmkgbWVtYnVrYSBhcGxpa2FzaSB0dWp1YW4gYXRhdSBmYWxsYmFjay1ueWEKICAoc2ViZWx1bW55YSBkaWFtLWRpYW0gZGlibG9raXIpLgotIFBvcHVwIGxvZ2luICh3aW5kb3cub3Blbikgc2VrYXJhbmcgbWVuamFsYW5rYW4gSmF2YVNjcmlwdCBzZWhpbmdnYQogIHJlZGlyZWN0IE9BdXRoIHNlbGVzYWkgZGVuZ2FuIGJlbmFyLgotIFBlbmdoYXB1c2FuIHByb2ZpbCBha3VuIG1lbmdob3JtYXRpIGhhc2lsIGBkZWxldGVQcm9maWxlKClgOyBwcm9maWwKICB5YW5nIG1hc2loIGRpcGFrYWkgdGV0YXAgYW50cmUgZGFuIGRpY29iYSBsYWdpIHBhZGEgcGVsdW5jdXJhbiBiZXJpa3V0bnlhLgotIEtvbnRlbiBjYW1wdXJhbiAobWl4ZWQgY29udGVudCkgZGltYXRpa2FuIHRvdGFsOyBzZW11YSBob3N0IGludGVybmFsCiAgaGFueWEgSFRUUFMuCi0gU2thbGEgaGFsYW1hbiBkaXBlcmJhaWtpICh3aWRlIHZpZXdwb3J0ICsgb3ZlcnZpZXcgbW9kZSkgZGFuCiAgU2FmZSBCcm93c2luZyBkaWFrdGlma2FuIGVrc3BsaXNpdC4KLSBBbGFtYXQgdGVyYWtoaXIgYWt1biBkaXNpbXBhbiB0YW5wYSBxdWVyeS9mcmFnbWVudCBkYW4gaGFsYW1hbiBsb2dvdXQKICB0aWRhayBwZXJuYWggZGlpbmdhdC4KLSBQZW1pbGloIGZpbGUgbWVuYW5nYW5pIGtlZ2FnYWxhbiBsZWJpaCBsdWFzIGFnYXIgdGlkYWsgbWFjZXQuCgpGb3JtYXQgZGF0YSBkYW4gbmFtYSBwcm9maWwgKGBtdXNlXzx1dWlkPmApIHRpZGFrIGJlcnViYWgsIGphZGkgZGF0YQpha3VuIGxhbWEgdGV0YXAgdGVyYmFjYSBzZXRlbGFoIHVwZ3JhZGUgZGVuZ2FuIGt1bmNpIHRhbmRhIHRhbmdhbiB5YW5nIHNhbWEuCgojIyBCdWlsZAoKQnVpbGQgYmVyamFsYW4gZGkgR2l0SHViIEFjdGlvbnMgKGAuZ2l0aHViL3dvcmtmbG93cy9idWlsZC55bWxgKToKdW5pdCB0ZXN0ICsgYGFzc2VtYmxlRGVidWdgLCBoYXNpbCBBUEsgdGVyc2VkaWEgc2ViYWdhaSBhcnRpZmFjdApgYW5kcm9pZGt1LWRlYnVnLWFwa2AgcGFkYSBoYWxhbWFuIHJ1bi4KClVudHVrIGJ1aWxkIHJpbGlzIGJlcnRhbmRhIHRhbmdhbiBzZW5kaXJpLCBzZWRpYWthbiBlbnZpcm9ubWVudCB2YXJpYWJsZQpiZXJpa3V0IChtaXNhbG55YSBHaXRIdWIgQWN0aW9ucyBzZWNyZXRzKSBsYWx1IGphbGFua2FuIGBhc3NlbWJsZVJlbGVhc2VgOgoKLSBgS0VZU1RPUkVfRklMRWAg4oCUIHBhdGggZmlsZSBrZXlzdG9yZSAoLmprcykKLSBgS0VZU1RPUkVfUEFTU1dPUkRgCi0gYEtFWV9BTElBU2AKLSBgS0VZX1BBU1NXT1JEYAoKSmFuZ2FuIHBlcm5haCBjb21taXQgZmlsZSBrZXlzdG9yZSBrZSByZXBvc2l0b3J5Lgo=
+# Muse Akun
+
+Aplikasi Android untuk mengelola beberapa akun Muse (muse.ai) dalam satu
+aplikasi. Setiap akun punya sesi login terpisah (profil WebView sendiri),
+jadi berpindah akun tidak perlu logout-login ulang.
+
+- Package: `id.personal.museakun`
+- Versi: **1.0.0** (versionCode 12)
+- Min SDK 26, target SDK 35
+- Kotlin + AndroidX WebKit (multi-profile WebView)
+
+Aplikasi independen. Tidak berafiliasi dengan Muse atau Meta.
+Developer: Asep Rianto (@asep283)
+
+## Fitur
+
+- Tab akun di bagian atas; ketuk untuk pindah, tahan untuk opsi
+  (ganti nama, hapus, cari akun, tentang, keluar).
+- Tambah akun tanpa batas praktis; nama 1–80 karakter.
+- Pencarian akun, tema terang/gelap/ikuti sistem, ikon launcher mengikuti tema.
+- Setiap akun mengingat halaman terakhirnya dan dibuka kembali di sana.
+- Unduhan dari halaman web tersimpan ke folder Downloads.
+- Tautan eksternal dan tautan `intent://` dibuka di aplikasi tujuan;
+  tautan `http://` diblokir, dan kesalahan sertifikat SSL tidak pernah
+  diteruskan.
+- Data akun tersimpan lokal (`accounts.dat` + cadangan `accounts.bak`)
+  dan pulih otomatis dari cadangan bila file utama rusak.
+
+## Perbaikan di v1.0.0
+
+- Unduhan sekarang berfungsi di dalam aplikasi (sebelumnya tidak ada
+  download listener): tautan http/https lewat DownloadManager dengan
+  cookie profil akun, unduhan `blob:` dan `data:` disimpan ke folder
+  Downloads (maks. 30 MB untuk blob), dan hasil akhir unduhan
+  diberitahukan lewat toast.
+- Tautan `intent://` kini membuka aplikasi tujuan atau fallback-nya
+  (sebelumnya diam-diam diblokir).
+- Popup login (window.open) kini tampil sebagai jendela interaktif di
+  profil akun yang sama (cookie, user agent, dan pengaturan disamakan
+  dengan tampilan utama), menangani `window.close()`, dan menyerahkan
+  kembali ke tampilan utama saat alur kembali ke muse.ai — alur OAuth
+  multi-redirect tidak lagi putus di tengah.
+- Host autentikasi persis `accounts.google.com` dan
+  `appleid.apple.com` diperlakukan internal, sehingga redirect masuk
+  Google/Apple (bila situs menawarkannya) selesai di dalam akun.
+- Penghapusan profil akun menghormati hasil `deleteProfile()`; profil
+  yang masih dipakai tetap antre dan dicoba lagi pada peluncuran berikutnya.
+- Konten campuran (mixed content) dimatikan total; semua host internal
+  hanya HTTPS.
+- Skala halaman diperbaiki (wide viewport + overview mode) dan
+  Safe Browsing diaktifkan eksplisit.
+- Alamat terakhir akun disimpan tanpa query/fragment dan halaman logout
+  tidak pernah diingat; navigasi SPA (pushState) ikut diingat lewat
+  `doUpdateVisitedHistory`.
+- Penyimpanan data akun berjalan di thread latar dengan penggabungan
+  tulisan beruntun, sehingga fsync tidak lagi memblokir antarmuka;
+  format atomik `accounts.dat`/`accounts.bak` tidak berubah.
+- Kesalahan server 5xx pada frame utama menampilkan overlay coba lagi;
+  pinch zoom diaktifkan (tombol zoom tetap disembunyikan); state WebView
+  (riwayat + posisi gulir) disimpan per akun saat tampilan di-trim dan
+  dipulihkan saat akun dibuka lagi.
+- Pemilih file menangani kegagalan lebih luas agar tidak macet.
+
+Format data dan nama profil (`muse_<uuid>`) tidak berubah, jadi data
+akun lama tetap terbaca setelah upgrade dengan kunci tanda tangan yang sama.
+
+## Build
+
+Build berjalan di GitHub Actions (`.github/workflows/build.yml`):
+unit test + `assembleDebug`, hasil APK tersedia sebagai artifact
+`androidku-debug-apk` pada halaman run.
+
+Untuk build rilis bertanda tangan sendiri, sediakan environment variable
+berikut (misalnya GitHub Actions secrets) lalu jalankan `assembleRelease`:
+
+- `KEYSTORE_FILE` — path file keystore (.jks)
+- `KEYSTORE_PASSWORD`
+- `KEY_ALIAS`
+- `KEY_PASSWORD`
+
+Jangan pernah commit file keystore ke repository.

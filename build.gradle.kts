@@ -1,1 +1,5 @@
-Ly8gVG9wLWxldmVsIGJ1aWxkIGZpbGUuIFBsdWdpbiB2ZXJzaW9ucyBsaXZlIGluIGdyYWRsZS9saWJzLnZlcnNpb25zLnRvbWwuCnBsdWdpbnMgewogICAgYWxpYXMobGlicy5wbHVnaW5zLmFuZHJvaWQuYXBwbGljYXRpb24pIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmFuZHJvaWQpIGFwcGx5IGZhbHNlCn0K
+// Top-level build file. Plugin versions live in gradle/libs.versions.toml.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+}

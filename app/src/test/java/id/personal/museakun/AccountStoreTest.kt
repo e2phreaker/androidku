@@ -1,1 +1,76 @@
-cGFja2FnZSBpZC5wZXJzb25hbC5tdXNlYWt1bgoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE5vdE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgQWNjb3VudFN0b3JlVGVzdCB7CgogICAgQGdldDpSdWxlCiAgICB2YWwgZm9sZGVyID0gVGVtcG9yYXJ5Rm9sZGVyKCkKCiAgICBAVGVzdAogICAgZnVuIGFkZFJlbmFtZUFuZFJlbWVtYmVyVXJsU3Vydml2ZVJlbG9hZCgpIHsKICAgICAgICB2YWwgZGlyID0gZm9sZGVyLm5ld0ZvbGRlcigiZGF0YSIpCiAgICAgICAgdmFsIHN0b3JlID0gQWNjb3VudFN0b3JlKGRpcikKICAgICAgICB2YWwgZmlyc3QgPSBzdG9yZS5hZGQoIkFrdW4gMSIpCiAgICAgICAgdmFsIHNlY29uZCA9IHN0b3JlLmFkZCgiQWt1biAyIikKICAgICAgICBzdG9yZS5yZW5hbWUoZmlyc3QuaWQsICJVdGFtYSIpCiAgICAgICAgc3RvcmUucmVtZW1iZXJVcmwoc2Vjb25kLmlkLCAiaHR0cHM6Ly9tdXNlLmFpL2NoYXQvYWJjIikKICAgICAgICBzdG9yZS5hY3RpdmF0ZShmaXJzdC5pZCkKCiAgICAgICAgdmFsIHJlbG9hZGVkID0gQWNjb3VudFN0b3JlKGRpcikKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcmVsb2FkZWQuYWNjb3VudHMoKS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygiVXRhbWEiLCByZWxvYWRlZC5maW5kKGZpcnN0LmlkKT8ubmFtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vbXVzZS5haS9jaGF0L2FiYyIsIHJlbG9hZGVkLmZpbmQoc2Vjb25kLmlkKT8udXJsKQogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdC5pZCwgcmVsb2FkZWQuYWN0aXZlKCk/LmlkKQogICAgICAgIGFzc2VydEVxdWFscygibXVzZV8iICsgZmlyc3QuaWQsIGZpcnN0LnByb2ZpbGVOYW1lKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZW1vdmVRdWV1ZXNQcm9maWxlRGVsZXRpb25BbmRQaWNrc05laWdoYm91cigpIHsKICAgICAgICB2YWwgZGlyID0gZm9sZGVyLm5ld0ZvbGRlcigiZGF0YSIpCiAgICAgICAgdmFsIHN0b3JlID0gQWNjb3VudFN0b3JlKGRpcikKICAgICAgICB2YWwgZmlyc3QgPSBzdG9yZS5hZGQoIkFrdW4gMSIpCiAgICAgICAgdmFsIHNlY29uZCA9IHN0b3JlLmFkZCgiQWt1biAyIikKICAgICAgICBzdG9yZS5hY3RpdmF0ZShzZWNvbmQuaWQpCiAgICAgICAgc3RvcmUucmVtb3ZlKHNlY29uZC5pZCkKCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5maW5kKHNlY29uZC5pZCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpcnN0LmlkLCBzdG9yZS5hY3RpdmUoKT8uaWQpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5wZW5kaW5nRGVsZXRlcygpLmNvbnRhaW5zKHNlY29uZC5wcm9maWxlTmFtZSgpKSkKCiAgICAgICAgc3RvcmUuZGVsZXRpb25Db21wbGV0ZShzZWNvbmQucHJvZmlsZU5hbWUoKSkKICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLnBlbmRpbmdEZWxldGVzKCkuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29ycnVwdE1haW5GaWxlRmFsbHNCYWNrVG9CYWNrdXAoKSB7CiAgICAgICAgdmFsIGRpciA9IGZvbGRlci5uZXdGb2xkZXIoImRhdGEiKQogICAgICAgIHZhbCBzdG9yZSA9IEFjY291bnRTdG9yZShkaXIpCiAgICAgICAgdmFsIGFjY291bnQgPSBzdG9yZS5hZGQoIkFrdW4gMSIpCiAgICAgICAgc3RvcmUucmVuYW1lKGFjY291bnQuaWQsICJDYWRhbmdhbiIpCgogICAgICAgIEZpbGUoZGlyLCAiYWNjb3VudHMuZGF0Iikud3JpdGVCeXRlcyhieXRlQXJyYXlPZigxLCAyLCAzKSkKICAgICAgICB2YWwgcmVjb3ZlcmVkID0gQWNjb3VudFN0b3JlKGRpcikKICAgICAgICBhc3NlcnRUcnVlKHJlY292ZXJlZC5yZWNvdmVyZWRCYWNrdXAoKSkKICAgICAgICBhc3NlcnROb3ROdWxsKHJlY292ZXJlZC5maW5kKGFjY291bnQuaWQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbmV4dE5hbWVTa2lwc1VzZWROYW1lcygpIHsKICAgICAgICB2YWwgZGlyID0gZm9sZGVyLm5ld0ZvbGRlcigiZGF0YSIpCiAgICAgICAgdmFsIHN0b3JlID0gQWNjb3VudFN0b3JlKGRpcikKICAgICAgICBzdG9yZS5hZGQoIkFrdW4gMSIpCiAgICAgICAgc3RvcmUuYWRkKCJBa3VuIDMiKQogICAgICAgIGFzc2VydEVxdWFscygiQWt1biAyIiwgc3RvcmUubmV4dE5hbWUoKSkKICAgIH0KfQo=
+package id.personal.museakun
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+
+class AccountStoreTest {
+
+    @get:Rule
+    val folder = TemporaryFolder()
+
+    @Test
+    fun addRenameAndRememberUrlSurviveReload() {
+        val dir = folder.newFolder("data")
+        val store = AccountStore(dir)
+        val first = store.add("Akun 1")
+        val second = store.add("Akun 2")
+        store.rename(first.id, "Utama")
+        store.rememberUrl(second.id, "https://muse.ai/chat/abc")
+        store.activate(first.id)
+        store.awaitWrites()
+
+        val reloaded = AccountStore(dir)
+        assertEquals(2, reloaded.accounts().size)
+        assertEquals("Utama", reloaded.find(first.id)?.name)
+        assertEquals("https://muse.ai/chat/abc", reloaded.find(second.id)?.url)
+        assertEquals(first.id, reloaded.active()?.id)
+        assertEquals("muse_" + first.id, first.profileName())
+    }
+
+    @Test
+    fun removeQueuesProfileDeletionAndPicksNeighbour() {
+        val dir = folder.newFolder("data")
+        val store = AccountStore(dir)
+        val first = store.add("Akun 1")
+        val second = store.add("Akun 2")
+        store.activate(second.id)
+        store.remove(second.id)
+
+        assertNull(store.find(second.id))
+        assertEquals(first.id, store.active()?.id)
+        assertTrue(store.pendingDeletes().contains(second.profileName()))
+
+        store.deletionComplete(second.profileName())
+        assertTrue(store.pendingDeletes().isEmpty())
+    }
+
+    @Test
+    fun corruptMainFileFallsBackToBackup() {
+        val dir = folder.newFolder("data")
+        val store = AccountStore(dir)
+        val account = store.add("Akun 1")
+        store.awaitWrites()
+        store.rename(account.id, "Cadangan")
+        store.awaitWrites()
+
+        File(dir, "accounts.dat").writeBytes(byteArrayOf(1, 2, 3))
+        val recovered = AccountStore(dir)
+        assertTrue(recovered.recoveredBackup())
+        assertNotNull(recovered.find(account.id))
+    }
+
+    @Test
+    fun nextNameSkipsUsedNames() {
+        val dir = folder.newFolder("data")
+        val store = AccountStore(dir)
+        store.add("Akun 1")
+        store.add("Akun 3")
+        assertEquals("Akun 2", store.nextName())
+    }
+}

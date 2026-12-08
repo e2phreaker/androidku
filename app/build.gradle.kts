@@ -1,1 +1,79 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uYW5kcm9pZCkKfQoKLy8gUmVsZWFzZSBzaWduaW5nIGlzIG9wdGlvbmFsOiB3aGVuIHRoZSBmb3VyIGVudmlyb25tZW50IHZhcmlhYmxlcyBiZWxvdyBhcmUKLy8gcHJlc2VudCAoZm9yIGV4YW1wbGUgYXMgR2l0SHViIEFjdGlvbnMgc2VjcmV0cyksIHRoZSByZWxlYXNlIGJ1aWxkIGlzCi8vIHNpZ25lZCB3aXRoIHRoYXQga2V5c3RvcmUuIFdpdGhvdXQgdGhlbSB0aGUgcmVsZWFzZSBidWlsZCBzdGF5cyB1bnNpZ25lZAovLyBhbmQgdGhlIGRlYnVnIGJ1aWxkIChzaWduZWQgd2l0aCB0aGUgc3RhbmRhcmQgZGVidWcga2V5KSBpcyB1c2VkIGluc3RlYWQuCnZhbCByZWxlYXNlS2V5c3RvcmU6IFN0cmluZz8gPSBTeXN0ZW0uZ2V0ZW52KCJLRVlTVE9SRV9GSUxFIikKdmFsIHJlbGVhc2VTdG9yZVBhc3N3b3JkOiBTdHJpbmc/ID0gU3lzdGVtLmdldGVudigiS0VZU1RPUkVfUEFTU1dPUkQiKQp2YWwgcmVsZWFzZUtleUFsaWFzOiBTdHJpbmc/ID0gU3lzdGVtLmdldGVudigiS0VZX0FMSUFTIikKdmFsIHJlbGVhc2VLZXlQYXNzd29yZDogU3RyaW5nPyA9IFN5c3RlbS5nZXRlbnYoIktFWV9QQVNTV09SRCIpCnZhbCBoYXNSZWxlYXNlU2lnbmluZyA9ICFyZWxlYXNlS2V5c3RvcmUuaXNOdWxsT3JCbGFuaygpICYmCiAgICAhcmVsZWFzZVN0b3JlUGFzc3dvcmQuaXNOdWxsT3JCbGFuaygpICYmCiAgICAhcmVsZWFzZUtleUFsaWFzLmlzTnVsbE9yQmxhbmsoKSAmJgogICAgIXJlbGVhc2VLZXlQYXNzd29yZC5pc051bGxPckJsYW5rKCkKCmFuZHJvaWQgewogICAgbmFtZXNwYWNlID0gImlkLnBlcnNvbmFsLm11c2Vha3VuIgogICAgY29tcGlsZVNkayA9IDM1CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJpZC5wZXJzb25hbC5tdXNlYWt1biIKICAgICAgICBtaW5TZGsgPSAyNgogICAgICAgIHRhcmdldFNkayA9IDM1CiAgICAgICAgLy8gdmVyc2lvbkNvZGUgc3RheXMgbW9ub3RvbmljICgxMiA+IHRoZSBwcmV2aW91cyAxMSkgc28gQW5kcm9pZAogICAgICAgIC8vIGFjY2VwdHMgdGhpcyBhcyBhbiB1cGdyYWRlIHdoZW4gaXQgaXMgc2lnbmVkIHdpdGggdGhlIHNhbWUga2V5LgogICAgICAgIHZlcnNpb25Db2RlID0gMTIKICAgICAgICB2ZXJzaW9uTmFtZSA9ICIxLjAuMCIKCiAgICAgICAgdGVzdEluc3RydW1lbnRhdGlvblJ1bm5lciA9ICJhbmRyb2lkeC50ZXN0LnJ1bm5lci5BbmRyb2lkSlVuaXRSdW5uZXIiCiAgICAgICAgdmVjdG9yRHJhd2FibGVzIHsKICAgICAgICAgICAgdXNlU3VwcG9ydExpYnJhcnkgPSB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIHNpZ25pbmdDb25maWdzIHsKICAgICAgICBpZiAoaGFzUmVsZWFzZVNpZ25pbmcpIHsKICAgICAgICAgICAgY3JlYXRlKCJyZWxlYXNlIikgewogICAgICAgICAgICAgICAgc3RvcmVGaWxlID0gZmlsZShyZWxlYXNlS2V5c3RvcmUhISkKICAgICAgICAgICAgICAgIHN0b3JlUGFzc3dvcmQgPSByZWxlYXNlU3RvcmVQYXNzd29yZAogICAgICAgICAgICAgICAga2V5QWxpYXMgPSByZWxlYXNlS2V5QWxpYXMKICAgICAgICAgICAgICAgIGtleVBhc3N3b3JkID0gcmVsZWFzZUtleVBhc3N3b3JkCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgYnVpbGRUeXBlcyB7CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIHByb2d1YXJkRmlsZXMoCiAgICAgICAgICAgICAgICBnZXREZWZhdWx0UHJvZ3VhcmRGaWxlKCJwcm9ndWFyZC1hbmRyb2lkLW9wdGltaXplLnR4dCIpLAogICAgICAgICAgICAgICAgInByb2d1YXJkLXJ1bGVzLnBybyIKICAgICAgICAgICAgKQogICAgICAgICAgICBpZiAoaGFzUmVsZWFzZVNpZ25pbmcpIHsKICAgICAgICAgICAgICAgIHNpZ25pbmdDb25maWcgPSBzaWduaW5nQ29uZmlncy5nZXRCeU5hbWUoInJlbGVhc2UiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgY29tcGlsZU9wdGlvbnMgewogICAgICAgIHNvdXJjZUNvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgIH0KICAgIGtvdGxpbk9wdGlvbnMgewogICAgICAgIGp2bVRhcmdldCA9ICIxNyIKICAgIH0KICAgIHBhY2thZ2luZyB7CiAgICAgICAgcmVzb3VyY2VzIHsKICAgICAgICAgICAgZXhjbHVkZXMgKz0gIi9NRVRBLUlORi97QUwyLjAsTEdQTDIuMX0iCiAgICAgICAgfQogICAgfQp9CgpkZXBlbmRlbmNpZXMgewogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb3JlLmt0eCkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHgud2Via2l0KQogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCn0K
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+}
+
+// Release signing is optional: when the four environment variables below are
+// present (for example as GitHub Actions secrets), the release build is
+// signed with that keystore. Without them the release build stays unsigned
+// and the debug build (signed with the standard debug key) is used instead.
+val releaseKeystore: String? = System.getenv("KEYSTORE_FILE")
+val releaseStorePassword: String? = System.getenv("KEYSTORE_PASSWORD")
+val releaseKeyAlias: String? = System.getenv("KEY_ALIAS")
+val releaseKeyPassword: String? = System.getenv("KEY_PASSWORD")
+val hasReleaseSigning = !releaseKeystore.isNullOrBlank() &&
+    !releaseStorePassword.isNullOrBlank() &&
+    !releaseKeyAlias.isNullOrBlank() &&
+    !releaseKeyPassword.isNullOrBlank()
+
+android {
+    namespace = "id.personal.museakun"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "id.personal.museakun"
+        minSdk = 26
+        targetSdk = 35
+        // versionCode stays monotonic (12 > the previous 11) so Android
+        // accepts this as an upgrade when it is signed with the same key.
+        versionCode = 12
+        versionName = "1.0.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables {
+            useSupportLibrary = true
+        }
+    }
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = file(releaseKeystore!!)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.webkit)
+    testImplementation(libs.junit)
+}
